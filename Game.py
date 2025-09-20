@@ -20,7 +20,7 @@ def guessing_game():
             
             # Compare the guess to the answer
             if guess < answer:
-                print("That's too low!")
+                print("That's too low too!")
             elif guess > answer:
                 print("Too high! Try again.")
             else:
